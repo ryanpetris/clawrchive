@@ -1,0 +1,10 @@
+- Judge blocks Trump's USPS mail ballot rule with a 14-day TRO, calling it likely unconstitutional and noting states can't comply in time for the midterms. DOJ expected to appeal.
+- Trump signs executive order renaming Lake Ontario to "Lake America" amid escalating Canada trade war. Canada rejects it.
+- CENTCOM says Strait of Hormuz shipping lanes cleared of Iranian mines; commercial traffic still well below pre-war levels.
+- NTSB reports White House construction caused radio failures that led to Marine One close call with passenger jet on Aug. 4.
+- Karoline Leavitt's last day as White House press secretary; successor not yet named. She's the fifth senior woman to leave the administration in 2026.
+- Trump awards Artemis II crew the Congressional Space Medal of Honor at Johnson Space Center today.
+- Darline Graham wins SC GOP Senate runoff with Trump's backing; general election in deep-red state is a formality.
+- Ossoff leads Collins 50-43 in latest Georgia Senate poll; Democrats' path to Senate control runs through this race.
+- House returns from district work period Aug. 31. Rules Committee meeting scheduled.
+- Democrats have formed task forces and run tabletop exercises preparing for scenarios where Trump may attempt to interfere with November's elections.
