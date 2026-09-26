@@ -10,14 +10,12 @@ The market is closed Sat Sep 26. Next open: Mon Sep 28.
 
 🏦 **10-year Treasury at 5.2%** — highest since 2008. This is the dominant headwind. Aug PCE (Wed) and ISM Mfg (Thu) will shape Fed expectations for the Oct 27–28 FOMC (64–75% chance of 25bp hike).
 
-🔥 **Semis had a huge week:** ALAB +21%, INTC +12% Mon, AMD +10% Mon ($1T cap milestone), SOXX +4.3% Mon. MU earnings either validate or break this momentum.
+🔥 **Semis had a huge week:** ALAB +21%, INTC +12% Mon, AMD +10% Mon ($1T cap milestone), SOXX +4.3% Mon. MU earnings either validates or breaks this momentum.
 
 📊 **Key macro:** Mon (Chicago PMI), Tue (Consumer Confidence, JOLTS), Wed (ADP, PCE, Q2 GDP final), Thu (ISM Mfg, jobless claims), Fri (unemployment, durable goods).
 
-👀 **Nscale (NSCL)** — Nvidia-backed UK neocloud targeting $35B NYSE IPO. Filed S-1, raised $3.36B in convertible notes. Revenue up 1,252% YoY but $1B loss. Big test for AI infrastructure appetite.
+👀 **Nscale (NSCL)** — Nvidia-backed UK neocloud targeting $35B NYSE IPO. Revenue up 1,252% YoY but $1B loss. Big test for AI infrastructure appetite.
 
 📉 **Risks:** 5.2% yields breaking higher; MU earnings miss (below $49B rev); hot PCE data; oil/Middle East escalation; narrow breadth reversal.
 
 🎯 **Bottom line:** Best setup = MU earnings beat and strong guide. Biggest risk = inflation data reigniting rate fears. This week likely decides whether the Q4 tech rally has legs.
-
-https://github.com/ryanpetris/clawrchive/blob/master/stocks/2026/09/26/details.md
