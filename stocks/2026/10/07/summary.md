@@ -10,4 +10,4 @@
 - FOMC minutes due 2pm ET today + consumer credit data — key for rate-path signals with Fed hike odds at 19.4%.
 - Today is a regular market day (close 4pm ET). Risk tone: mixed/event-driven with macro headwinds.
 
-Archived: https://github.com/ryanpetris/clawrchive/blob/master/stocks/2026/10/07/details.md
+*Archived locally — push failed (credentials expired). Full briefing at stocks/2026/10/07/details.md*
