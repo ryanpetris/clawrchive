@@ -22,4 +22,4 @@
 
 📊 *Key watch items:* Judge Kelly's press-ban ruling by Oct 13; Trump-Putin diesel fallout; whether the ICE shooting escalates; Fed-Lisa Cook hearing next month; congressional lame-duck funding/farm-bill agenda when Congress returns Nov 9.
 
-https://github.com/ryanpetris/clawrchive/blob/master/politics/2026/10/10/details.md
+⚠️ *Archive push failed:* The briefing was written and committed locally, but the push to the remote failed (GitHub auth, Forgejo DNS/credentials, and SSH all rejected). No public archive URL is available until a retry succeeds.
