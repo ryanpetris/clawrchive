@@ -20,4 +20,4 @@
 
 Outlook: bifurcated day — financials support the tape while tech consolidates near NDX 27,200 support. Semi strength needs ASML/TSMC to deliver; a cool CPI is the fastest path back to risk-on.
 
-https://github.com/ryanpetris/clawrchive/blob/master/stocks/2026/10/13/details.md
+⚠️ *Archive push failed:* The briefing was written and committed locally, but the push to the remote failed (GitHub auth, Forgejo DNS/credentials, and SSH all rejected). No public archive URL is available until a retry succeeds.
