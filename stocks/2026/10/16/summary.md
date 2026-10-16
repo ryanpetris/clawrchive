@@ -13,4 +13,6 @@
 
 **Outlook**: Bifurcated open — Tesla momentum and stabilizing chip names vs lingering AI debt and rate concerns. Most likely to move: TSLA (bullish, Roadster + earnings setup), NVDA (partnership news flow), INTC (foundry story), CRWD (target raise).
 
+⚠️ Push to GitHub failed — archive stored locally only. Public URL not available.
+
 https://github.com/ryanpetris/clawrchive/blob/master/stocks/2026/10/16/details.md
