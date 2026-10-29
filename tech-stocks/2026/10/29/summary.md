@@ -15,4 +15,4 @@
 
 **Bottom line:** The market now punishes AI cash burn (GOOGL, META) and rewards cash-flow-positive AI (MSFT, ORCL). AMZN tonight is the pivotal test of the hyperscaler capex debate.
 
-https://github.com/ryanpetris/clawrchive/blob/master/tech-stocks/2026/10/29/details.md
+⚠️ *Archive push failed:* The briefing was written and committed locally, but the push to the remote failed (GitHub auth rejected; Forgejo write credentials expired; SSH client unavailable). No public archive URL is available until a retry succeeds.
